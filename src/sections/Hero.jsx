@@ -26,39 +26,37 @@ const Hero = () => {
         <header className="flex flex-col justify-center md:w-full w-screen md:px-20 px-5">
           <div className="flex flex-col gap-7">
             <div className="hero-text">
-              <h1>
-                Shaping
-                <span className="slide">
-                  <span className="wrapper">
-                    {words.map((word, index) => (
-                      <span
-                        key={index}
-                        className="flex items-center md:gap-3 gap-1 pb-2"
-                      >
-                        <img
-                          src={word.imgPath}
-                          alt="person"
-                          className="xl:size-12 md:size-10 size-7 md:p-2 p-1 rounded-full bg-white-50"
-                        />
-                        <span>{word.text}</span>
-                      </span>
-                    ))}
-                  </span>
-                </span>
-              </h1>
-              <h1>into Real Projects</h1>
-              <h1>that Deliver Results</h1>
+              <h1>Kanishk Pareek</h1>
+              <h1>Data Analyst | Python, SQL, Power BI</h1>
+              <h1>Converting raw transactional data into business insights</h1>
             </div>
-
+ 
             <p className="text-white-50 md:text-xl relative z-10 pointer-events-none">
-              Hi, I’m Adrian, a developer based in Croatia with a passion for
-              code.
+              I build end-to-end data pipelines, interactive dashboards, and
+              analytical models that help teams spot revenue leakage and make
+              confident decisions.
             </p>
-
+            <div className="mt-6 text-white-50 space-y-2 relative z-10">
+              <p>📍 New Delhi</p>
+              <p>📧 pareekmannu78@gmail.com</p>
+              <p>📞 +91 7701848415</p>
+              <p>
+                🔗
+                <a
+                  href="https://www.linkedin.com/in/kanishkpareek7701"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-[#8eb7ff] hover:underline"
+                >
+                  linkedin.com/in/kanishkpareek7701
+                </a>
+              </p>
+            </div>
+ 
             <Button
-              text="See My Work"
+              text="See Experience"
               className="md:w-80 md:h-16 w-60 h-12"
-              id="counter"
+              id="experience"
             />
           </div>
         </header>
