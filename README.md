@@ -88,8 +88,8 @@ Make sure you have the following installed on your machine:
 **Cloning the Repository**
 
 ```bash
-git clone https://github.com/adrianhajdin/3d-portfolio.git
-cd 3d-portfolio
+git clone https://github.com/pareekmannu/portfolio-website-.git
+cd portfolio-website-
 ```
 
 **Installation**
@@ -102,7 +102,7 @@ npm install
 
 **Set Up Environment Variables**
 
-Create a new file named `.env` in the root of your project and add the following content:
+Copy `.env.example` to `.env` (or create a new `.env` file) and add the following content:
 
 ```env
 VITE_APP_EMAILJS_SERVICE_ID=
