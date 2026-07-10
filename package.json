@@ -1,7 +1,13 @@
 {
-  "name": "three-d-portfolio-2025",
+  "name": "portfolio-website",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Interactive 3D portfolio website built with React, Three.js, and GSAP",
+  "author": "pareekmannu",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pareekmannu/portfolio-website-.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
