@@ -2,7 +2,7 @@
 
 An interactive 3D portfolio built with React, Three.js, and GSAP. Features animated 3D scenes, scroll-driven interactions, and a responsive layout suitable for developers and designers.
 
-**Live demo:** [https://3d-portfolio-paree.vercel.app](https://3d-portfolio-paree.vercel.app)
+**Live demo on Vercel:** [https://3d-portfolio-paree.vercel.app](https://3d-portfolio-paree.vercel.app)
 
 **Repository:** [github.com/pareekmannu/portfolio-website-](https://github.com/pareekmannu/portfolio-website-)
 
@@ -96,6 +96,8 @@ npm run preview
 ## Deployment
 
 This project is configured for [Vercel](https://vercel.com/) (free tier).
+
+- Production deployment verified at: [https://3d-portfolio-paree.vercel.app](https://3d-portfolio-paree.vercel.app)
 
 ### Deploy via Vercel CLI
 
